@@ -1,0 +1,12 @@
+.venv/
+.git/
+.env
+.env.*
+**/__pycache__/
+*.pyc
+.DS_Store
+.streamlit/secrets.toml
+data/raw/
+data/processed/
+*_backup.py
+*_before_styling.py

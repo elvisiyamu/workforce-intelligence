@@ -1,0 +1,44 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Python virtual environments
+.venv/
+venv/
+
+# Database credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Raw and processed data
+data/raw/
+data/processed/
+
+# Data exports pending privacy review
+data/exports/
+
+# Backup files
+*_backup.py
+*_before_styling.py
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
